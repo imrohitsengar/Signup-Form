@@ -18,9 +18,6 @@ main{
     align-items: center;
     width:1181px;
     height:712px;
-    margin-top:154px;
-    margin-bottom:154px;
-    margin-left:198px;
     background-color:black;
 }
 form{
@@ -41,7 +38,7 @@ main input{
     color:white;
     font-size:24px;
     font-weight: 300;
-    background-color: red;
+    background-color: black;
     height: 46.008544921875px;
     width:1177px ;
     margin-top:20px;
