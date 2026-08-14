@@ -18,6 +18,9 @@ main{
     align-items: center;
     width:1181px;
     height:712px;
+    margin-top:154px;
+    margin-bottom:154px;
+    margin-left:198px;
     background-color:black;
 }
 form{
