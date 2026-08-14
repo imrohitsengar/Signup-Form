@@ -1,0 +1,114 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family: "Inter";
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:1181px;
+    height:712px;
+    background-color:black;
+}
+form{
+    height:100%;
+    width:100%;
+    position: relative;
+}
+h1{
+    font-size: 64px;
+    font-weight:400;
+    color:white;
+    margin-bottom: 10px;
+}
+
+main input{
+    border:none;
+    border-bottom:1px solid white;
+    color:white;
+    font-size:24px;
+    font-weight: 300;
+    background-color: black;
+    height: 46.008544921875px;
+    width:1177px ;
+    margin-top:20px;
+}
+main input::placeholder{
+    color:white;
+}
+main label{
+    color:white;
+    font-size: 24px;
+    font-weight: 300;
+}
+main input[type="radio"]{
+    appearance: none;
+    -webkit-appearance: none;
+    height: 17px;
+    width: 17px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: transparent;
+    margin-top: 35px;
+    margin-right: 10px;
+    cursor: pointer;
+    vertical-align: -2px;
+    position: relative;
+}
+main input[type="radio"]:checked{
+    background-color: white;
+    background-clip: content-box;
+    padding: 3px;
+}
+main input+label{
+    margin-right: 75px;
+    cursor: pointer;
+}
+    
+main input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    height: 21px;
+    width: 21px;
+    border: 1px solid white;
+    border-radius: 0;
+    background-color: transparent;
+    margin-top: 35px;
+    margin-right: 10px;
+    cursor: pointer;
+    vertical-align: -2px;
+    position: relative;
+}
+main input[type="checkbox"]:checked{
+    background-color: white;
+}
+main input[type="checkbox"]:checked::after{
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 9px;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+main button{
+    height:58px;
+    width: 226px;
+    font-size: 24px;
+    font-weight: 300;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
